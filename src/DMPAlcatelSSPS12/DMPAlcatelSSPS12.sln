@@ -1,0 +1,434 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DMPAlcatelSSPS12", "DMPAlcatelSSPS12\DMPAlcatelSSPS12.vcproj", "{D5555283-7475-4ED9-A8D2-E140FC2430B9}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DMPAlcatelSSPS12PS", "DMPAlcatelSSPS12\DMPAlcatelSSPS12PS.vcproj", "{A17C1C5E-6365-4F74-B62E-882866470859}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9} = {D5555283-7475-4ED9-A8D2-E140FC2430B9}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Framework", "Framework", "{8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\FrameworkCommonTypes.h = DMPAlcatelSSPS12\Framework\FrameworkCommonTypes.h
+		DMPAlcatelSSPS12\Framework\FrameworkConcepts.txt = DMPAlcatelSSPS12\Framework\FrameworkConcepts.txt
+		DMPAlcatelSSPS12\Framework\FrameworkConfig.h = DMPAlcatelSSPS12\Framework\FrameworkConfig.h
+		DMPAlcatelSSPS12\Framework\FrameworkHistory.h = DMPAlcatelSSPS12\Framework\FrameworkHistory.h
+		DMPAlcatelSSPS12\Framework\FrameworkHoardConfig.h = DMPAlcatelSSPS12\Framework\FrameworkHoardConfig.h
+		DMPAlcatelSSPS12\Framework\frameworkinit.h = DMPAlcatelSSPS12\Framework\frameworkinit.h
+		DMPAlcatelSSPS12\Framework\FrameworkRunningConfig.h = DMPAlcatelSSPS12\Framework\FrameworkRunningConfig.h
+		DMPAlcatelSSPS12\Framework\FrameworkWPPConfig.h = DMPAlcatelSSPS12\Framework\FrameworkWPPConfig.h
+		DMPAlcatelSSPS12\Framework\FrameworkWPPImpl.h = DMPAlcatelSSPS12\Framework\FrameworkWPPImpl.h
+		DMPAlcatelSSPS12\Framework\wpp.bat = DMPAlcatelSSPS12\Framework\wpp.bat
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Bins", "Bins", "{55C996F6-CA6D-4108-9E7D-CA466EE0FC31}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CrashLib", "CrashLib", "{61F245C9-44CA-4A3B-8394-D7741A29E3B5}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\CrashLib\CrashLib.h = DMPAlcatelSSPS12\Framework\CrashLib\CrashLib.h
+		DMPAlcatelSSPS12\Framework\CrashLib\implicit_link.h = DMPAlcatelSSPS12\Framework\CrashLib\implicit_link.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Hoard", "Hoard", "{F9AC8B74-90E8-41FF-AB0D-86BF8413B3CA}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Hoard\implicit_link.h = DMPAlcatelSSPS12\Framework\Hoard\implicit_link.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Loki", "Loki", "{CD45E6F9-FE7D-4EB3-9DE8-20E7B65C028C}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Loki\AbstractFactory.h = DMPAlcatelSSPS12\Framework\Loki\AbstractFactory.h
+		DMPAlcatelSSPS12\Framework\Loki\AssocVector.h = DMPAlcatelSSPS12\Framework\Loki\AssocVector.h
+		DMPAlcatelSSPS12\Framework\Loki\CHANGES = DMPAlcatelSSPS12\Framework\Loki\CHANGES
+		DMPAlcatelSSPS12\Framework\Loki\ConstPolicy.h = DMPAlcatelSSPS12\Framework\Loki\ConstPolicy.h
+		DMPAlcatelSSPS12\Framework\Loki\DataGenerators.h = DMPAlcatelSSPS12\Framework\Loki\DataGenerators.h
+		DMPAlcatelSSPS12\Framework\Loki\EmptyType.h = DMPAlcatelSSPS12\Framework\Loki\EmptyType.h
+		DMPAlcatelSSPS12\Framework\Loki\Factory.h = DMPAlcatelSSPS12\Framework\Loki\Factory.h
+		DMPAlcatelSSPS12\Framework\Loki\Function.h = DMPAlcatelSSPS12\Framework\Loki\Function.h
+		DMPAlcatelSSPS12\Framework\Loki\Functor.h = DMPAlcatelSSPS12\Framework\Loki\Functor.h
+		DMPAlcatelSSPS12\Framework\Loki\HierarchyGenerators.h = DMPAlcatelSSPS12\Framework\Loki\HierarchyGenerators.h
+		DMPAlcatelSSPS12\Framework\Loki\LockingPtr.h = DMPAlcatelSSPS12\Framework\Loki\LockingPtr.h
+		DMPAlcatelSSPS12\Framework\Loki\LokiExport.h = DMPAlcatelSSPS12\Framework\Loki\LokiExport.h
+		DMPAlcatelSSPS12\Framework\Loki\LokiTypeInfo.h = DMPAlcatelSSPS12\Framework\Loki\LokiTypeInfo.h
+		DMPAlcatelSSPS12\Framework\Loki\MultiMethods.h = DMPAlcatelSSPS12\Framework\Loki\MultiMethods.h
+		DMPAlcatelSSPS12\Framework\Loki\NullType.h = DMPAlcatelSSPS12\Framework\Loki\NullType.h
+		DMPAlcatelSSPS12\Framework\Loki\OrderedStatic.cpp = DMPAlcatelSSPS12\Framework\Loki\OrderedStatic.cpp
+		DMPAlcatelSSPS12\Framework\Loki\OrderedStatic.h = DMPAlcatelSSPS12\Framework\Loki\OrderedStatic.h
+		DMPAlcatelSSPS12\Framework\Loki\Pimpl.h = DMPAlcatelSSPS12\Framework\Loki\Pimpl.h
+		DMPAlcatelSSPS12\Framework\Loki\README = DMPAlcatelSSPS12\Framework\Loki\README
+		DMPAlcatelSSPS12\Framework\Loki\readme.txt = DMPAlcatelSSPS12\Framework\Loki\readme.txt
+		DMPAlcatelSSPS12\Framework\Loki\RefToValue.h = DMPAlcatelSSPS12\Framework\Loki\RefToValue.h
+		DMPAlcatelSSPS12\Framework\Loki\Register.h = DMPAlcatelSSPS12\Framework\Loki\Register.h
+		DMPAlcatelSSPS12\Framework\Loki\SafeFormat.cpp = DMPAlcatelSSPS12\Framework\Loki\SafeFormat.cpp
+		DMPAlcatelSSPS12\Framework\Loki\SafeFormat.h = DMPAlcatelSSPS12\Framework\Loki\SafeFormat.h
+		DMPAlcatelSSPS12\Framework\Loki\ScopeGuard.h = DMPAlcatelSSPS12\Framework\Loki\ScopeGuard.h
+		DMPAlcatelSSPS12\Framework\Loki\Sequence.h = DMPAlcatelSSPS12\Framework\Loki\Sequence.h
+		DMPAlcatelSSPS12\Framework\Loki\Singleton.cpp = DMPAlcatelSSPS12\Framework\Loki\Singleton.cpp
+		DMPAlcatelSSPS12\Framework\Loki\Singleton.h = DMPAlcatelSSPS12\Framework\Loki\Singleton.h
+		DMPAlcatelSSPS12\Framework\Loki\SmallObj.cpp = DMPAlcatelSSPS12\Framework\Loki\SmallObj.cpp
+		DMPAlcatelSSPS12\Framework\Loki\SmallObj.h = DMPAlcatelSSPS12\Framework\Loki\SmallObj.h
+		DMPAlcatelSSPS12\Framework\Loki\SmartPtr.cpp = DMPAlcatelSSPS12\Framework\Loki\SmartPtr.cpp
+		DMPAlcatelSSPS12\Framework\Loki\SmartPtr.h = DMPAlcatelSSPS12\Framework\Loki\SmartPtr.h
+		DMPAlcatelSSPS12\Framework\Loki\static_check.h = DMPAlcatelSSPS12\Framework\Loki\static_check.h
+		DMPAlcatelSSPS12\Framework\Loki\StrongPtr.cpp = DMPAlcatelSSPS12\Framework\Loki\StrongPtr.cpp
+		DMPAlcatelSSPS12\Framework\Loki\StrongPtr.h = DMPAlcatelSSPS12\Framework\Loki\StrongPtr.h
+		DMPAlcatelSSPS12\Framework\Loki\Threads.h = DMPAlcatelSSPS12\Framework\Loki\Threads.h
+		DMPAlcatelSSPS12\Framework\Loki\Tuple.h = DMPAlcatelSSPS12\Framework\Loki\Tuple.h
+		DMPAlcatelSSPS12\Framework\Loki\Typelist.h = DMPAlcatelSSPS12\Framework\Loki\Typelist.h
+		DMPAlcatelSSPS12\Framework\Loki\TypelistMacros.h = DMPAlcatelSSPS12\Framework\Loki\TypelistMacros.h
+		DMPAlcatelSSPS12\Framework\Loki\TypeManip.h = DMPAlcatelSSPS12\Framework\Loki\TypeManip.h
+		DMPAlcatelSSPS12\Framework\Loki\TypeTraits.h = DMPAlcatelSSPS12\Framework\Loki\TypeTraits.h
+		DMPAlcatelSSPS12\Framework\Loki\Visitor.h = DMPAlcatelSSPS12\Framework\Loki\Visitor.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{94F42FBF-D624-41EA-9121-588EF9F5C76D}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source\atlextensions.hpp = DMPAlcatelSSPS12\Framework\Source\atlextensions.hpp
+		DMPAlcatelSSPS12\Framework\Source\BaseService.hpp = DMPAlcatelSSPS12\Framework\Source\BaseService.hpp
+		DMPAlcatelSSPS12\Framework\Source\BLOBCache.h = DMPAlcatelSSPS12\Framework\Source\BLOBCache.h
+		DMPAlcatelSSPS12\Framework\Source\ConstFramework.hpp = DMPAlcatelSSPS12\Framework\Source\ConstFramework.hpp
+		DMPAlcatelSSPS12\Framework\Source\CryptoHelpers.h = DMPAlcatelSSPS12\Framework\Source\CryptoHelpers.h
+		DMPAlcatelSSPS12\Framework\Source\DataConversion.hpp = DMPAlcatelSSPS12\Framework\Source\DataConversion.hpp
+		DMPAlcatelSSPS12\Framework\Source\filethreadpool.h = DMPAlcatelSSPS12\Framework\Source\filethreadpool.h
+		DMPAlcatelSSPS12\Framework\Source\InstanceManager.hpp = DMPAlcatelSSPS12\Framework\Source\InstanceManager.hpp
+		DMPAlcatelSSPS12\Framework\Source\LinearServiceExecution.hpp = DMPAlcatelSSPS12\Framework\Source\LinearServiceExecution.hpp
+		DMPAlcatelSSPS12\Framework\Source\memallocators.h = DMPAlcatelSSPS12\Framework\Source\memallocators.h
+		DMPAlcatelSSPS12\Framework\Source\MemoryPool.h = DMPAlcatelSSPS12\Framework\Source\MemoryPool.h
+		DMPAlcatelSSPS12\Framework\Source\MRSWLockAPI.h = DMPAlcatelSSPS12\Framework\Source\MRSWLockAPI.h
+		DMPAlcatelSSPS12\Framework\Source\Patterns_Aggregator.h = DMPAlcatelSSPS12\Framework\Source\Patterns_Aggregator.h
+		DMPAlcatelSSPS12\Framework\Source\patterns_functor.h = DMPAlcatelSSPS12\Framework\Source\patterns_functor.h
+		DMPAlcatelSSPS12\Framework\Source\Patterns_SmartPtr.h = DMPAlcatelSSPS12\Framework\Source\Patterns_SmartPtr.h
+		DMPAlcatelSSPS12\Framework\Source\Patterns_Types.h = DMPAlcatelSSPS12\Framework\Source\Patterns_Types.h
+		DMPAlcatelSSPS12\Framework\Source\PatternsImp.h = DMPAlcatelSSPS12\Framework\Source\PatternsImp.h
+		DMPAlcatelSSPS12\Framework\Source\Policy_functor.h = DMPAlcatelSSPS12\Framework\Source\Policy_functor.h
+		DMPAlcatelSSPS12\Framework\Source\policy_memory.h = DMPAlcatelSSPS12\Framework\Source\policy_memory.h
+		DMPAlcatelSSPS12\Framework\Source\Policy_Threads.h = DMPAlcatelSSPS12\Framework\Source\Policy_Threads.h
+		DMPAlcatelSSPS12\Framework\Source\ServiceControl.h = DMPAlcatelSSPS12\Framework\Source\ServiceControl.h
+		DMPAlcatelSSPS12\Framework\Source\ServiceControlIDL.h = DMPAlcatelSSPS12\Framework\Source\ServiceControlIDL.h
+		DMPAlcatelSSPS12\Framework\Source\ServiceExecutionIDL.h = DMPAlcatelSSPS12\Framework\Source\ServiceExecutionIDL.h
+		DMPAlcatelSSPS12\Framework\Source\ServiceFactory.hpp = DMPAlcatelSSPS12\Framework\Source\ServiceFactory.hpp
+		DMPAlcatelSSPS12\Framework\Source\ServiceHandler.hpp = DMPAlcatelSSPS12\Framework\Source\ServiceHandler.hpp
+		DMPAlcatelSSPS12\Framework\Source\ServiceHistoryIDL.h = DMPAlcatelSSPS12\Framework\Source\ServiceHistoryIDL.h
+		DMPAlcatelSSPS12\Framework\Source\ServiceManager.hpp = DMPAlcatelSSPS12\Framework\Source\ServiceManager.hpp
+		DMPAlcatelSSPS12\Framework\Source\ServiceRegistration.h = DMPAlcatelSSPS12\Framework\Source\ServiceRegistration.h
+		DMPAlcatelSSPS12\Framework\Source\ServiceStateManagement.hpp = DMPAlcatelSSPS12\Framework\Source\ServiceStateManagement.hpp
+		DMPAlcatelSSPS12\Framework\Source\SingletonsImp.h = DMPAlcatelSSPS12\Framework\Source\SingletonsImp.h
+		DMPAlcatelSSPS12\Framework\Source\stringtreesearch.h = DMPAlcatelSSPS12\Framework\Source\stringtreesearch.h
+		DMPAlcatelSSPS12\Framework\Source\SyncronizationData.h = DMPAlcatelSSPS12\Framework\Source\SyncronizationData.h
+		DMPAlcatelSSPS12\Framework\Source\SyncronizationPrimitives.h = DMPAlcatelSSPS12\Framework\Source\SyncronizationPrimitives.h
+		DMPAlcatelSSPS12\Framework\Source\SystemRunTimeGlobals.h = DMPAlcatelSSPS12\Framework\Source\SystemRunTimeGlobals.h
+		DMPAlcatelSSPS12\Framework\Source\texception.h = DMPAlcatelSSPS12\Framework\Source\texception.h
+		DMPAlcatelSSPS12\Framework\Source\ThreadFixedCStringT.h = DMPAlcatelSSPS12\Framework\Source\ThreadFixedCStringT.h
+		DMPAlcatelSSPS12\Framework\Source\TUDTSafeArray.h = DMPAlcatelSSPS12\Framework\Source\TUDTSafeArray.h
+		DMPAlcatelSSPS12\Framework\Source\TwoStageParallelSrvExec.hpp = DMPAlcatelSSPS12\Framework\Source\TwoStageParallelSrvExec.hpp
+		DMPAlcatelSSPS12\Framework\Source\TypeTraits.h = DMPAlcatelSSPS12\Framework\Source\TypeTraits.h
+		DMPAlcatelSSPS12\Framework\Source\Utils.h = DMPAlcatelSSPS12\Framework\Source\Utils.h
+		DMPAlcatelSSPS12\Framework\Source\VCUE_MemoryCache.h = DMPAlcatelSSPS12\Framework\Source\VCUE_MemoryCache.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_ATLMFC", "Source_ATLMFC", "{B91F8947-430E-41F0-A0CC-A3844B075FDD}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_ATLMFC\atlbase7_1.h = DMPAlcatelSSPS12\Framework\Source_ATLMFC\atlbase7_1.h
+		DMPAlcatelSSPS12\Framework\Source_ATLMFC\atlbase8.h = DMPAlcatelSSPS12\Framework\Source_ATLMFC\atlbase8.h
+		DMPAlcatelSSPS12\Framework\Source_ATLMFC\atldbcli8.hpp = DMPAlcatelSSPS12\Framework\Source_ATLMFC\atldbcli8.hpp
+		DMPAlcatelSSPS12\Framework\Source_ATLMFC\sqlncli.h = DMPAlcatelSSPS12\Framework\Source_ATLMFC\sqlncli.h
+		DMPAlcatelSSPS12\Framework\Source_ATLMFC\sqloledb.h = DMPAlcatelSSPS12\Framework\Source_ATLMFC\sqloledb.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_DMP", "Source_DMP", "{3F29A3F2-7C05-41FA-A0CC-4116D888C348}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPConfig.h = DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPConfig.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPDefHelpers.h = DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPDefHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPDefinitions.h = DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPDefinitions.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPSingletons.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\FrameworkDMPSingletons.hpp
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BD", "BD", "{DAA4FB10-EFBC-4AC4-827B-6D2322C06441}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_DateCache.h = DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_DateCache.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_LastFileID.h = DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_LastFileID.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_PhoneCache.h = DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_PhoneCache.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_PlanoDeNumeracao.h = DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_PlanoDeNumeracao.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_WorldNumberingPlan.h = DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_Get_WorldNumberingPlan.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_ImporterFinalizer.h = DMPAlcatelSSPS12\Framework\Source_DMP\BD\SP_ImporterFinalizer.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Cache", "Cache", "{D8E28EBD-6218-4D40-ABFE-5D76FE8EBC57}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\cacheregconfigshims.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\cacheregconfigshims.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\cachesingletons.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\cachesingletons.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\DatabaseBaseCache.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\DatabaseBaseCache.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\DateClassificationCacheImpl.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\DateClassificationCacheImpl.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\NumberDecoderCacheImpl.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\NumberDecoderCacheImpl.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\NumberingPlanData.h = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\NumberingPlanData.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\PhoneNumberData.h = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\PhoneNumberData.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\RegistryCache.h = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\RegistryCache.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\Cache\WorldNumberingPlanData.h = DMPAlcatelSSPS12\Framework\Source_DMP\Cache\WorldNumberingPlanData.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CDR", "CDR", "{9040C14B-014B-4FE5-BAD3-F2601D49B312}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\asn1.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\asn1.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\asn1_BERFields.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\asn1_BERFields.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR2BD_TypeMapHelpers.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR2BD_TypeMapHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BCDDataHelpers.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BCDDataHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BCDFields.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BCDFields.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BinaryDataHelpers.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BinaryDataHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BinaryFields.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_BinaryFields.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_ClearValuePolicies.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_ClearValuePolicies.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_GenericDB.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_GenericDB.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_GenericPolicies.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\CDR_GenericPolicies.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\CDR\Generic_Action_Maps.h = DMPAlcatelSSPS12\Framework\Source_DMP\CDR\Generic_Action_Maps.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Config", "Config", "{117E3BD4-2D2C-4FE1-921D-4DAA96D64B51}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\Config\filelisthelpers.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Config\filelisthelpers.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Config\NumberingPlanRegConfigShim.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Config\NumberingPlanRegConfigShim.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Config\RegistryNumberingPlan.h = DMPAlcatelSSPS12\Framework\Source_DMP\Config\RegistryNumberingPlan.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "IDManager", "IDManager", "{C7B03373-88CB-457A-A113-BCF7E458EA49}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\FileIDManagerRegConfigAdaptor.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\FileIDManagerRegConfigAdaptor.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\fileidmanagerregconfigshim.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\fileidmanagerregconfigshim.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\GlobalIDManagerSingleton.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\GlobalIDManagerSingleton.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\IDManager.h = DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\IDManager.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\IDManagerImpl.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\IDManagerImpl.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\RegistryFileIDManager.h = DMPAlcatelSSPS12\Framework\Source_DMP\IDManager\RegistryFileIDManager.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Workers", "Workers", "{01112C42-D001-41AA-A872-2750811058FD}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRBCPFinalizer.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRBCPFinalizer.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRDecoder.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRDecoder.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRDecoderConfigData.h = DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRDecoderConfigData.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRDecoderEx.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRDecoderEx.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRFastRowsetFinalizer.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRFastRowsetFinalizer.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRFinalizerConfigData.h = DMPAlcatelSSPS12\Framework\Source_DMP\Workers\CDRFinalizerConfigData.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WorkManager", "WorkManager", "{ADA2B31A-D212-4512-B053-D1C5C3417D1C}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\BaseWorkItem.h = DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\BaseWorkItem.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\CDRWorkItem.h = DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\CDRWorkItem.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\FileWorkItem.h = DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\FileWorkItem.h
+		DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\FileWorkItemManager.hpp = DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\FileWorkItemManager.hpp
+		DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\WorkItemManager.h = DMPAlcatelSSPS12\Framework\Source_DMP\WorkManager\WorkItemManager.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_PRV", "Source_PRV", "{0B3291B2-2916-4F4B-B68F-A36F208D759A}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_PRV\FrameworkPRVConfig.h = DMPAlcatelSSPS12\Framework\Source_PRV\FrameworkPRVConfig.h
+		DMPAlcatelSSPS12\Framework\Source_PRV\FrameworkPRVDefHelpers.h = DMPAlcatelSSPS12\Framework\Source_PRV\FrameworkPRVDefHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_PRV\FrameworkPRVDefinitions.h = DMPAlcatelSSPS12\Framework\Source_PRV\FrameworkPRVDefinitions.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_RAW", "Source_RAW", "{858219E8-C0FD-4538-B6FC-25872BFA1F95}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_RAW\FrameworkRAWConfig.h = DMPAlcatelSSPS12\Framework\Source_RAW\FrameworkRAWConfig.h
+		DMPAlcatelSSPS12\Framework\Source_RAW\FrameworkRAWDefHelpers.h = DMPAlcatelSSPS12\Framework\Source_RAW\FrameworkRAWDefHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_RAW\FrameworkRAWDefinitions.h = DMPAlcatelSSPS12\Framework\Source_RAW\FrameworkRAWDefinitions.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_Utils", "Source_Utils", "{FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "bds", "bds", "{4B915F4C-6412-41AE-B3BD-55F2ACE9A42C}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\bds\InitUtil.h = DMPAlcatelSSPS12\Framework\Source_Utils\bds\InitUtil.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\bds\initutil2-log.txt = DMPAlcatelSSPS12\Framework\Source_Utils\bds\initutil2-log.txt
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CLI", "CLI", "{E2017785-D0C7-4733-84D1-8C40703AB319}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\CLI\CLIUtils.h = DMPAlcatelSSPS12\Framework\Source_Utils\CLI\CLIUtils.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "COM", "COM", "{5F724BCA-C352-4E19-BEAC-04DD10FF5653}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\COM\TUDTSafeArray.h = DMPAlcatelSSPS12\Framework\Source_Utils\COM\TUDTSafeArray.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{F137F5E4-118B-4960-9E3D-6F40A3BB56CB}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\Data\DataVeneers.h = DMPAlcatelSSPS12\Framework\Source_Utils\Data\DataVeneers.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Data\StringListParser.h = DMPAlcatelSSPS12\Framework\Source_Utils\Data\StringListParser.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Data\type_initializer.h = DMPAlcatelSSPS12\Framework\Source_Utils\Data\type_initializer.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Parser", "Parser", "{73CFF73A-954B-4CCC-8DFF-B0BDA9D5AA42}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Venners", "Venners", "{A19F41EA-4F3E-4CB0-8AD4-56DE76178DA6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Files", "Files", "{897916AC-3B1B-49D3-A57C-BDE1C1F62D89}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\Files\file_functors.hpp = DMPAlcatelSSPS12\Framework\Source_Utils\Files\file_functors.hpp
+		DMPAlcatelSSPS12\Framework\Source_Utils\Files\filename_functors.hpp = DMPAlcatelSSPS12\Framework\Source_Utils\Files\filename_functors.hpp
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Memory", "Memory", "{03017AC3-BB9E-4D08-95FB-4075229682B3}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\Memory\shared_buffer.h = DMPAlcatelSSPS12\Framework\Source_Utils\Memory\shared_buffer.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "msclr", "msclr", "{81720D98-AE2B-4D71-B723-C3E7FD8518F9}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal.h = DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_atl.h = DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_atl.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_cppstd.h = DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_cppstd.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_stringarray.h = DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_stringarray.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_windows.h = DMPAlcatelSSPS12\Framework\Source_Utils\msclr\marshal_windows.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\msclr\Readme.txt = DMPAlcatelSSPS12\Framework\Source_Utils\msclr\Readme.txt
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "OLEDB", "OLEDB", "{1079BB39-0D1C-4B71-941F-8E9160AD0D18}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\DBType.h = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\DBType.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\FastRowsetDBMapping.h = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\FastRowsetDBMapping.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\OLEDBextensions.h = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\OLEDBextensions.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\OLEDBHelpers.h = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\OLEDBHelpers.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\OLEDBUtils.hpp = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\OLEDBUtils.hpp
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\sqlbcp.hpp = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\sqlbcp.hpp
+		DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\sqlrowsetfastload.hpp = DMPAlcatelSSPS12\Framework\Source_Utils\OLEDB\sqlrowsetfastload.hpp
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Registry", "Registry", "{95296340-BB33-4A9D-87E6-8AC4DB81D631}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\Registry\RegistryEnumerator.h = DMPAlcatelSSPS12\Framework\Source_Utils\Registry\RegistryEnumerator.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Registry\RegistryMapper.h = DMPAlcatelSSPS12\Framework\Source_Utils\Registry\RegistryMapper.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Registry\RegistryMonitoring.h = DMPAlcatelSSPS12\Framework\Source_Utils\Registry\RegistryMonitoring.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResourceManager", "ResourceManager", "{E3A9220C-0262-45DA-AAFB-DE17439C5F37}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\ResourceManager\ResourceRelease.h = DMPAlcatelSSPS12\Framework\Source_Utils\ResourceManager\ResourceRelease.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResourceRelease", "ResourceRelease", "{4A0ED256-EA02-4164-9342-9555172491B4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Syncronization", "Syncronization", "{CB9979BF-EEC1-4DF0-8480-2FA7C9EF2E02}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\Syncronization\MRSWLockAPI.h = DMPAlcatelSSPS12\Framework\Source_Utils\Syncronization\MRSWLockAPI.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Syncronization\SyncronizationData.h = DMPAlcatelSSPS12\Framework\Source_Utils\Syncronization\SyncronizationData.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Syncronization\SyncronizationPrimitives.h = DMPAlcatelSSPS12\Framework\Source_Utils\Syncronization\SyncronizationPrimitives.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Threads", "Threads", "{489D7A91-8C11-49A9-9AB6-0F8779ED7983}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\Threads\Thread.hpp = DMPAlcatelSSPS12\Framework\Source_Utils\Threads\Thread.hpp
+		DMPAlcatelSSPS12\Framework\Source_Utils\Threads\ThreadPoolEx.h = DMPAlcatelSSPS12\Framework\Source_Utils\Threads\ThreadPoolEx.h
+		DMPAlcatelSSPS12\Framework\Source_Utils\Threads\ThreadUtils.h = DMPAlcatelSSPS12\Framework\Source_Utils\Threads\ThreadUtils.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "XML", "XML", "{A6D00AFC-4546-4C0E-B956-2AFBD80BAC36}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Utils\XML\StringXMLHelpers.h = DMPAlcatelSSPS12\Framework\Source_Utils\XML\StringXMLHelpers.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_Wrappers", "Source_Wrappers", "{FEF885AE-CFFC-4540-9B0B-1F7A5FF3C6FA}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPboost_memory.h = DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPboost_memory.h
+		DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPcomutil.h = DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPcomutil.h
+		DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPFastFormat.h = DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPFastFormat.h
+		DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPwinstl_findfile_sequence.h = DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPwinstl_findfile_sequence.h
+		DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPwinstl_performance_counter.h = DMPAlcatelSSPS12\Framework\Source_Wrappers\WRPwinstl_performance_counter.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source_XML", "Source_XML", "{C44B7A2F-408C-48FB-94C6-44337559B87D}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\Source_XML\implicit_link.h = DMPAlcatelSSPS12\Framework\Source_XML\implicit_link.h
+		DMPAlcatelSSPS12\Framework\Source_XML\Markup.cpp = DMPAlcatelSSPS12\Framework\Source_XML\Markup.cpp
+		DMPAlcatelSSPS12\Framework\Source_XML\Markup.h = DMPAlcatelSSPS12\Framework\Source_XML\Markup.h
+		DMPAlcatelSSPS12\Framework\Source_XML\MarkupEx.cpp = DMPAlcatelSSPS12\Framework\Source_XML\MarkupEx.cpp
+		DMPAlcatelSSPS12\Framework\Source_XML\MarkupEx.h = DMPAlcatelSSPS12\Framework\Source_XML\MarkupEx.h
+		DMPAlcatelSSPS12\Framework\Source_XML\MarkupMSXML.cpp = DMPAlcatelSSPS12\Framework\Source_XML\MarkupMSXML.cpp
+		DMPAlcatelSSPS12\Framework\Source_XML\MarkupMSXML.h = DMPAlcatelSSPS12\Framework\Source_XML\MarkupMSXML.h
+		DMPAlcatelSSPS12\Framework\Source_XML\MarkupSTL.cpp = DMPAlcatelSSPS12\Framework\Source_XML\MarkupSTL.cpp
+		DMPAlcatelSSPS12\Framework\Source_XML\MarkupSTL.h = DMPAlcatelSSPS12\Framework\Source_XML\MarkupSTL.h
+		DMPAlcatelSSPS12\Framework\Source_XML\xmllite.h = DMPAlcatelSSPS12\Framework\Source_XML\xmllite.h
+		DMPAlcatelSSPS12\Framework\Source_XML\XMLReader.hpp = DMPAlcatelSSPS12\Framework\Source_XML\XMLReader.hpp
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TraceLogger", "TraceLogger", "{D0A780BD-36C4-4CF8-924E-7D6F79B81790}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\TraceLogger\implicit_link.h = DMPAlcatelSSPS12\Framework\TraceLogger\implicit_link.h
+		DMPAlcatelSSPS12\Framework\TraceLogger\TraceLogger.h = DMPAlcatelSSPS12\Framework\TraceLogger\TraceLogger.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TraceWpp", "TraceWpp", "{337E61A8-4BB0-4FEB-AFF6-F9E95E6D57AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ZIPUtil", "ZIPUtil", "{8B64D41E-29AA-42EB-9816-1BFF93DE96C7}"
+	ProjectSection(SolutionItems) = preProject
+		DMPAlcatelSSPS12\Framework\ZIPUtil\implicit_link.h = DMPAlcatelSSPS12\Framework\ZIPUtil\implicit_link.h
+		DMPAlcatelSSPS12\Framework\ZIPUtil\readme.txt = DMPAlcatelSSPS12\Framework\ZIPUtil\readme.txt
+		DMPAlcatelSSPS12\Framework\ZIPUtil\unzip.h = DMPAlcatelSSPS12\Framework\ZIPUtil\unzip.h
+		DMPAlcatelSSPS12\Framework\ZIPUtil\zip.h = DMPAlcatelSSPS12\Framework\ZIPUtil\zip.h
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 3
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = DMPAlcatelSSPS12\\DMPAlcatelSSPS12.vcproj
+		SccLocalPath1 = .
+		SccProjectFilePathRelativizedFromConnection1 = DMPAlcatelSSPS12\\
+		SccProjectUniqueName2 = DMPAlcatelSSPS12\\DMPAlcatelSSPS12PS.vcproj
+		SccLocalPath2 = .
+		SccProjectFilePathRelativizedFromConnection2 = DMPAlcatelSSPS12\\
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Debug|Win32.ActiveCfg = Debug|Win32
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Debug|Win32.Build.0 = Debug|Win32
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Release|Win32.ActiveCfg = Release|Win32
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Release|Win32.Build.0 = Release|Win32
+		{A17C1C5E-6365-4F74-B62E-882866470859}.Debug|Win32.ActiveCfg = Debug|Win32
+		{A17C1C5E-6365-4F74-B62E-882866470859}.Release|Win32.ActiveCfg = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{55C996F6-CA6D-4108-9E7D-CA466EE0FC31} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{61F245C9-44CA-4A3B-8394-D7741A29E3B5} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{F9AC8B74-90E8-41FF-AB0D-86BF8413B3CA} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{CD45E6F9-FE7D-4EB3-9DE8-20E7B65C028C} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{94F42FBF-D624-41EA-9121-588EF9F5C76D} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{B91F8947-430E-41F0-A0CC-A3844B075FDD} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{3F29A3F2-7C05-41FA-A0CC-4116D888C348} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{0B3291B2-2916-4F4B-B68F-A36F208D759A} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{858219E8-C0FD-4538-B6FC-25872BFA1F95} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{FEF885AE-CFFC-4540-9B0B-1F7A5FF3C6FA} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{C44B7A2F-408C-48FB-94C6-44337559B87D} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{D0A780BD-36C4-4CF8-924E-7D6F79B81790} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{337E61A8-4BB0-4FEB-AFF6-F9E95E6D57AB} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{8B64D41E-29AA-42EB-9816-1BFF93DE96C7} = {8596CE01-8C2B-4BC9-93C5-19B4486EBFD0}
+		{DAA4FB10-EFBC-4AC4-827B-6D2322C06441} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{D8E28EBD-6218-4D40-ABFE-5D76FE8EBC57} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{9040C14B-014B-4FE5-BAD3-F2601D49B312} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{117E3BD4-2D2C-4FE1-921D-4DAA96D64B51} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{C7B03373-88CB-457A-A113-BCF7E458EA49} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{01112C42-D001-41AA-A872-2750811058FD} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{ADA2B31A-D212-4512-B053-D1C5C3417D1C} = {3F29A3F2-7C05-41FA-A0CC-4116D888C348}
+		{4B915F4C-6412-41AE-B3BD-55F2ACE9A42C} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{E2017785-D0C7-4733-84D1-8C40703AB319} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{5F724BCA-C352-4E19-BEAC-04DD10FF5653} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{F137F5E4-118B-4960-9E3D-6F40A3BB56CB} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{897916AC-3B1B-49D3-A57C-BDE1C1F62D89} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{03017AC3-BB9E-4D08-95FB-4075229682B3} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{81720D98-AE2B-4D71-B723-C3E7FD8518F9} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{1079BB39-0D1C-4B71-941F-8E9160AD0D18} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{95296340-BB33-4A9D-87E6-8AC4DB81D631} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{E3A9220C-0262-45DA-AAFB-DE17439C5F37} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{4A0ED256-EA02-4164-9342-9555172491B4} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{CB9979BF-EEC1-4DF0-8480-2FA7C9EF2E02} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{489D7A91-8C11-49A9-9AB6-0F8779ED7983} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{A6D00AFC-4546-4C0E-B956-2AFBD80BAC36} = {FB4A62A1-CCE7-4103-AEA2-6FAFCE8F68D5}
+		{73CFF73A-954B-4CCC-8DFF-B0BDA9D5AA42} = {F137F5E4-118B-4960-9E3D-6F40A3BB56CB}
+		{A19F41EA-4F3E-4CB0-8AD4-56DE76178DA6} = {F137F5E4-118B-4960-9E3D-6F40A3BB56CB}
+	EndGlobalSection
+EndGlobal

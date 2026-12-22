@@ -1,0 +1,11 @@
+HKCR
+{
+	NoRemove AppID
+	{
+		'%APPID%' = s 'DMPAlcatelSSPS12'
+		'DMPAlcatelSSPS12.EXE'
+		{
+			val AppID = s '%APPID%'
+		}
+	}
+}

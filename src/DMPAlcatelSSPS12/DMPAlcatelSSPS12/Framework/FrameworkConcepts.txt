@@ -1,0 +1,86 @@
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+The concept of Shims: A thin, often tapered piece of material, used to fill gaps, make something level, or adjust something to fit properly.
+
+Definition: Attribute Shims
+
+Attribute shims retrieve attributes or states of instances of the types for which they are defined.
+
+The names of attribute shims take the form get_xxx, where xxx represents the particular attribute being accessed (except where they form part of a composite shim concept).
+
+The values returned from attribute shims are always valid outside the instance of the shim, in cases where the shim is implemented by the creation of a temporary object.
+
+
+Definition: Logical Shims
+
+Logical shims are a refinement of attribute shims in that they report on the state of an instance to which they are applied.
+
+The names of logical shims take the form of an interrogative coupled with the particular attribute or state being queried. Examples would be is_open, has_element, is_null.
+
+
+Definition: Control Shims
+
+Control shims define operations that are applied to the instances of the types for which they are defined.
+
+The names of control shims take the form of an imperative element coupled with the particular attribute or state being modified. Examples would be make_empty, dump_contents
+
+
+Definition: Conversion Shims
+
+Conversion shims operate by converting instances of the range of compatible types to a single target type.
+
+The names of attribute shims take the form to_xxx, where xxx is the name of, or represents, the target type, for example, to_int.
+
+The values returned from conversion shims may be provided by intermediate temporary objects, so must only ever be used from within the expression containing the shim.
+
+
+Definition: Composite Shims
+
+Composite shims are a combination of two or more fundamental shim concepts.
+
+The names of composite shims do not have a fixed convention, but rather take a name indicative of their purpose.
+
+Composite shims obey the most restrictive rule, or combination of rules, from their constituent shims.
+
+
+Definition: Access Shims
+
+Access shims are a combination of Attribute and Conversion shims, which are used to access the values of the instances of the types for which they are defined.
+
+The values may have to be synthesized via conversion shims.
+
+The values returned from access shims may be provided by intermediate temporary objects, so must only ever be used from within the expression containing the shim.
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+The concept of Veneer: A thin leaf or layer of a more valuable or beautiful material for overlaying an inferior one.
+
+Definition: Veneers
+
+A veneer can be a template class with the following characteristics:
+
+1) It derives, usually publicly, from its primary parameterizing type.
+
+2) It accommodates, and adheres to, the polymorphic nature of its primary parameterizing type. This means that a veneer cannot define any virtual methods of its own, though it can 
+override those defined by its primary parameterizing type.
+
+3) It may not define any nonstatic member variables.
+
+The consequence of 2 and 3 is that a veneer may not change the memory footprint of its primary parameterizing type, and this is achieved by virtue of the 
+Empty Derived Optimization, a very widely supported optimization. In other words, instances of a veneer composite have the same size as the primary parameterizing type.
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+The concept of Bolt-ins: A strong pin, of iron or other material, used to fasten or hold something in place, often having a head at one end and screw thread cut upon the other end.
+
+Definition: Bolt-ins
+
+Bolt-ins are template classes with the following characteristics:
+
+They derive, usually publicly, from their primary parameterizing type.
+
+They accommodate the polymorphic nature of their primary parameterizing type. Usually they also adhere to the nature, but this is not always the case, and they may define 
+virtual methods of their own, in addition to overriding those defined by the primary parameterizing type.
+
+They may increase the footprint of the primary parameterizing type by the definition of member variables, virtual functions, and additional inheritance from nonempty types.

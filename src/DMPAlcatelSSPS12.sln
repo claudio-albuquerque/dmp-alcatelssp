@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual Studio 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DMPAlcatelSSPS12", "DMPAlcatelSSPS12\DMPAlcatelSSPS12.vcproj", "{D5555283-7475-4ED9-A8D2-E140FC2430B9}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DMPAlcatelSSPS12PS", "DMPAlcatelSSPS12\DMPAlcatelSSPS12PS.vcproj", "{A17C1C5E-6365-4F74-B62E-882866470859}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9} = {D5555283-7475-4ED9-A8D2-E140FC2430B9}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SourceCodeControl) = preSolution
+		SccNumberOfProjects = 3
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = DMPAlcatelSSPS12\\DMPAlcatelSSPS12.vcproj
+		SccLocalPath1 = .
+		SccProjectFilePathRelativizedFromConnection1 = DMPAlcatelSSPS12\\
+		SccProjectUniqueName2 = DMPAlcatelSSPS12\\DMPAlcatelSSPS12PS.vcproj
+		SccLocalPath2 = .
+		SccProjectFilePathRelativizedFromConnection2 = DMPAlcatelSSPS12\\
+	EndGlobalSection
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Debug|Win32.ActiveCfg = Debug|Win32
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Debug|Win32.Build.0 = Debug|Win32
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Release|Win32.ActiveCfg = Release|Win32
+		{D5555283-7475-4ED9-A8D2-E140FC2430B9}.Release|Win32.Build.0 = Release|Win32
+		{A17C1C5E-6365-4F74-B62E-882866470859}.Debug|Win32.ActiveCfg = Debug|Win32
+		{A17C1C5E-6365-4F74-B62E-882866470859}.Release|Win32.ActiveCfg = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
